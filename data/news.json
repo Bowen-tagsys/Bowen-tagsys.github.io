@@ -1,14 +1,22 @@
 [
   {
-    "date": "2025-01-01",
-    "content": "Welcome to my new academic homepage! This template is available on GitHub.",
-    "links": [
-        { "text": "GitHub", "url": "https://github.com/yihangtao/AcaNova-X" }
-    ]
+    "date": "2026-07-01",
+    "content": "Paper \"Deep-Soil Acoustic Backscatter Networking for Electrical Substation Grounding Assessment\" accepted to ACM SIGCOMM 2026!",
+    "links": []
   },
   {
-     "date": "2024-12-15",
-     "content": "One paper titled 'A Novel Approach to AI' was accepted to CVPR 2025!",
-     "links": []
+    "date": "2026-06-01",
+    "content": "Paper \"Edge-efficient AI for Acoustic Channel Estimation in Resource-constrained Subsurface IoT Systems\" published in Complex & Intelligent Systems.",
+    "links": []
+  },
+  {
+    "date": "2025-12-01",
+    "content": "Paper \"Entropy-Calibrated Label Distribution Learning\" accepted to NeurIPS 2025!",
+    "links": []
+  },
+  {
+    "date": "2025-09-01",
+    "content": "Started MPhil in the Department of Computing at The Hong Kong Polytechnic University, supervised by Prof. Lei Yang.",
+    "links": []
   }
 ]

@@ -1,48 +1,61 @@
 [
   {
-    "title": "AcaNova-X: A Modern and Elegant Academic Website Template",
-    "displayTitle": "AcaNova-X: A Modern Academic Homepage with Featured Publications and Demo Preview Support",
-    "authors": "<strong>Your Name</strong>*, Collaborator A*, Collaborator B",
+    "title": "Deep-Soil Acoustic Backscatter Networking for Electrical Substation Grounding Assessment",
+    "authors": "Fengrui Zhang, Shaorong Wang, <strong>Bowen Xue</strong>, Lei Yang",
     "type": "accepted",
-    "isFirstAuthor": true,
+    "isFirstAuthor": false,
     "showOnHomepage": true,
     "featuredOrder": 1,
-    "venue": "CVPR 2025",
-    "year": "2025",
-    "highlight": "(Oral)",
-    "thumbnail": "assets/publications/placeholder/paper-thumb.png",
+    "venue": "ACM SIGCOMM 2026",
+    "year": "2026",
+    "highlight": "",
+    "thumbnail": "assets/publications/sigcomm2026/paper-thumb.png",
     "tags": [
-      { "text": "Paper", "link": "#" },
-      { "text": "Code", "link": "#" },
-      { "text": "Project Page", "link": "#" }
+      { "text": "Paper", "link": "https://scholar.google.com/citations?user=jCTj2SkAAAAJ" }
     ]
   },
   {
-    "title": "Another Great Research Work on Machine Learning",
-    "authors": "Collaborator A, <strong>Your Name</strong>, Collaborator B",
+    "title": "Entropy-Calibrated Label Distribution Learning",
+    "authors": "Yunan Lu, <strong>Bowen Xue</strong>, Xiuyi Jia, Lei Yang",
     "type": "accepted",
     "isFirstAuthor": false,
     "showOnHomepage": true,
     "featuredOrder": 2,
-    "venue": "NeurIPS 2024",
-    "year": "2024",
-    "highlight": "(Spotlight)",
-    "thumbnail": "assets/publications/placeholder/paper-thumb.png",
+    "venue": "NeurIPS 2025",
+    "year": "2025",
+    "highlight": "",
+    "thumbnail": "assets/publications/neurips2025/paper-thumb.png",
     "tags": [
-      { "text": "Paper", "link": "#" }
+      { "text": "Paper", "link": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/9baded199ea27b236a9d2582f756c34f-Abstract-Conference.html" }
     ]
   },
   {
-    "title": "Preprint Example with Demo Preview",
-    "authors": "<strong>Your Name</strong>, Collaborator C, Collaborator D",
-    "type": "preprint",
-    "isFirstAuthor": true,
-    "showOnHomepage": false,
-    "venue": "Under Review",
-    "thumbnail": "assets/publications/placeholder/paper-thumb.png",
+    "title": "Edge-efficient AI for Acoustic Channel Estimation in Resource-constrained Subsurface IoT Systems",
+    "authors": "Heyun Lin, <strong>Bowen Xue</strong>, Hualiang Luo, Fengrui Zhang, Lei Yang",
+    "type": "accepted",
+    "isFirstAuthor": false,
+    "showOnHomepage": true,
+    "featuredOrder": 3,
+    "venue": "Complex & Intelligent Systems",
+    "year": "2026",
+    "highlight": "",
+    "thumbnail": "assets/publications/cis2026/paper-thumb.png",
     "tags": [
-      { "text": "Paper", "link": "#" },
-      { "text": "Code", "link": "#" }
+      { "text": "Paper", "link": "https://scholar.google.com/citations?user=jCTj2SkAAAAJ" }
+    ]
+  },
+  {
+    "title": "Generative Learning from Semantically Confused Label Distribution via Auto-Encoding Variational Bayes",
+    "authors": "Xinhai Li, Chenxu Meng, Heng Zhou, Yi Guo, <strong>Bowen Xue</strong>, Tianzuo Yu, Yunan Lu",
+    "type": "accepted",
+    "isFirstAuthor": false,
+    "showOnHomepage": false,
+    "venue": "Electronics",
+    "year": "2025",
+    "highlight": "",
+    "thumbnail": "assets/publications/electronics2025/paper-thumb.png",
+    "tags": [
+      { "text": "Paper", "link": "https://scholar.google.com/citations?user=jCTj2SkAAAAJ" }
     ]
   }
 ]
