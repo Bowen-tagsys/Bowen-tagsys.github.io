@@ -30,21 +30,6 @@
     ]
   },
   {
-    "title": "Edge-efficient AI for Acoustic Channel Estimation in Resource-constrained Subsurface IoT Systems",
-    "authors": "Heyun Lin, <strong>Bowen Xue</strong>, Hualiang Luo, Fengrui Zhang, Lei Yang",
-    "type": "accepted",
-    "isFirstAuthor": false,
-    "showOnHomepage": true,
-    "featuredOrder": 3,
-    "venue": "Complex & Intelligent Systems",
-    "year": "2026",
-    "highlight": "",
-    "thumbnail": "assets/publications/cis2026/paper-thumb.png",
-    "tags": [
-      { "text": "Paper", "link": "https://scholar.google.com/citations?user=jCTj2SkAAAAJ" }
-    ]
-  },
-  {
     "title": "Generative Learning from Semantically Confused Label Distribution via Auto-Encoding Variational Bayes",
     "authors": "Xinhai Li, Chenxu Meng, Heng Zhou, Yi Guo, <strong>Bowen Xue</strong>, Tianzuo Yu, Yunan Lu",
     "type": "accepted",
