@@ -28,19 +28,5 @@
     "tags": [
       { "text": "Paper", "link": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/9baded199ea27b236a9d2582f756c34f-Abstract-Conference.html" }
     ]
-  },
-  {
-    "title": "Generative Learning from Semantically Confused Label Distribution via Auto-Encoding Variational Bayes",
-    "authors": "Xinhai Li, Chenxu Meng, Heng Zhou, Yi Guo, <strong>Bowen Xue</strong>, Tianzuo Yu, Yunan Lu",
-    "type": "accepted",
-    "isFirstAuthor": false,
-    "showOnHomepage": false,
-    "venue": "Electronics",
-    "year": "2025",
-    "highlight": "",
-    "thumbnail": "assets/publications/electronics2025/paper-thumb.png",
-    "tags": [
-      { "text": "Paper", "link": "https://scholar.google.com/citations?user=jCTj2SkAAAAJ" }
-    ]
   }
 ]
