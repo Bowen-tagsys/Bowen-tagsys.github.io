@@ -1,7 +1,7 @@
 [
   {
     "title": "Deep-Soil Acoustic Backscatter Networking for Electrical Substation Grounding Assessment",
-    "authors": "Fengrui Zhang, Shaorong Wang, <strong>Bowen Xue</strong>, Lei Yang",
+    "authors": "Fengrui Zhang, Shanyue Wang, <strong>Bowen Xue</strong>, Lei Yang",
     "type": "accepted",
     "isFirstAuthor": false,
     "showOnHomepage": true,
@@ -11,7 +11,7 @@
     "highlight": "",
     "thumbnail": "assets/publications/sigcomm2026/paper-thumb.png",
     "tags": [
-      { "text": "Paper", "link": "https://scholar.google.com/citations?user=jCTj2SkAAAAJ" }
+      { "text": "Paper", "link": "https://dl.acm.org/doi/abs/10.1145/3789240.3829168" }
     ]
   },
   {
