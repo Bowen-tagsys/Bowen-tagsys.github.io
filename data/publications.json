@@ -28,5 +28,18 @@
     "tags": [
       { "text": "Paper", "link": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/9baded199ea27b236a9d2582f756c34f-Abstract-Conference.html" }
     ]
+  },
+  {
+    "title": "HeCoScatter: Enabling Heterogeneous IoT Radio Coexistence with WiFi Backscatter",
+    "authors": "Shanyue Wang, <strong>Bowen Xue</strong>, Dawei Yan, Feiyu Han, Lei Yang",
+    "type": "accepted",
+    "isFirstAuthor": false,
+    "showOnHomepage": false,
+    "featuredOrder": 3,
+    "venue": "IEEE INFOCOM 2027",
+    "year": "2027",
+    "highlight": "",
+    "thumbnail": "assets/publications/infocom2027/paper-thumb.png",
+    "tags": []
   }
 ]
