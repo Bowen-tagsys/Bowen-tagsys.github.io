@@ -549,7 +549,7 @@ function getVenueShortName(venueStr, year) {
     let s = venueStr.replace(/\d{4}/g, '').trim();
     let suffix = '';
 
-    const conferences = ['NeurIPS', 'ICML', 'CVPR', 'ICCV', 'ECCV', 'ICRA', 'AAAI', 'GLOBECOM', 'INFOCOM', 'MOBICOM'];
+    const conferences = ['SIGCOMM', 'NeurIPS', 'ICML', 'CVPR', 'ICCV', 'ECCV', 'ICRA', 'AAAI', 'GLOBECOM', 'INFOCOM', 'MOBICOM'];
     for (const conf of conferences) {
         if (s.includes(conf)) {
             if (year) {
@@ -592,6 +592,7 @@ function getVenueFullName(venueStr) {
     if (s.includes('IoTJ') || s.includes('IOTJ')) return 'IEEE Internet of Things Journal';
     if (s.includes('LNET') || s.includes('LNet')) return 'IEEE Networking Letters';
 
+    if (s.includes('SIGCOMM')) return 'ACM Conference on Data Communication';
     if (s.includes('NeurIPS')) return 'Annual Conference on Neural Information Processing Systems';
     if (s.includes('ICML')) return 'International Conference on Machine Learning';
     if (s.includes('CVPR')) return 'IEEE/CVF Conference on Computer Vision and Pattern Recognition';
