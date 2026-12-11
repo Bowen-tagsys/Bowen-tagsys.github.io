@@ -20,7 +20,7 @@
     "type": "accepted",
     "isFirstAuthor": false,
     "showOnHomepage": true,
-    "featuredOrder": 4,
+    "featuredOrder": 3,
     "venue": "NeurIPS 2025",
     "year": "2025",
     "highlight": "",
@@ -47,12 +47,12 @@
     "authors": "Shanyue Wang, Yubo Yan, Feiyu Han, <strong>Bowen Xue</strong>, Peng Yang, Lei Yang, Xiang-Yang Li",
     "type": "accepted",
     "isFirstAuthor": false,
-    "showOnHomepage": true,
-    "featuredOrder": 3,
+    "showOnHomepage": false,
+    "featuredOrder": 4,
     "venue": "IEEE Transactions on Mobile Computing",
     "year": "2026",
     "highlight": "",
-    "thumbnail": "",
+    "thumbnail": "assets/publications/tmc2026/paper-thumb.png",
     "tags": [
       { "text": "DOI", "link": "https://doi.org/10.1109/TMC.2026.3729710" }
     ]
